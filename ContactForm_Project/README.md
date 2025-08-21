@@ -1,10 +1,5 @@
 # Contact Form Project
 
-## Project Details
-Name: Divya V
-Batch: Web Development
-Project Title: Contact Form Project (React + Node.js + MongoDB)
-
 ## How to Run
 
 1. Open terminal in backend folder:
